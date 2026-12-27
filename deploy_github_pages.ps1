@@ -60,6 +60,13 @@ if ([string]::IsNullOrWhiteSpace($RepoName)) {
 $repoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $repoRoot
 
+# Configurar helper de credenciales SOLO a nivel de este repositorio (no toca configuracion global SGPMI)
+& git config credential.helper ""
+& git config --add credential.helper "!gh auth git-credential"
+if ($LASTEXITCODE -ne 0) {
+    throw "No se pudo configurar credential.helper local para gh."
+}
+
 # Reemplazar marcador TU_USUARIO_GITHUB en index.html
 $indexPath = Join-Path $repoRoot "index.html"
 if (-not (Test-Path $indexPath)) {
@@ -87,8 +94,11 @@ $fullRepo = "$GitHubUser/$RepoName"
 $remoteUrl = "https://github.com/$fullRepo.git"
 
 # Verificar si el repositorio ya existe en GitHub
+$prevEap = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 & gh repo view $fullRepo 1>$null 2>$null
 $repoExists = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = $prevEap
 
 if (-not $repoExists) {
     Write-Host "Creando repositorio publico $fullRepo y subiendo rama main..." -ForegroundColor Cyan
@@ -112,12 +122,17 @@ if (-not $repoExists) {
 
 # Habilitar GitHub Pages en rama main / raiz
 Write-Host "Configurando GitHub Pages en rama 'main' (ruta '/')..." -ForegroundColor Cyan
+$prevEap = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 & gh api --method POST "repos/$fullRepo/pages" -f "build_type=legacy" -f "source[branch]=main" -f "source[path]=/" 1>$null 2>$null
-if ($LASTEXITCODE -ne 0) {
+$pagesExit = $LASTEXITCODE
+if ($pagesExit -ne 0) {
     & gh api --method PUT "repos/$fullRepo/pages" -f "build_type=legacy" -f "source[branch]=main" -f "source[path]=/" 1>$null 2>$null
-    if ($LASTEXITCODE -ne 0) {
-        Write-Warning "No se pudo confirmar automaticamente la activacion de GitHub Pages via API. Verifica Settings -> Pages en https://github.com/$fullRepo/settings/pages"
-    }
+    $pagesExit = $LASTEXITCODE
+}
+$ErrorActionPreference = $prevEap
+if ($pagesExit -ne 0) {
+    Write-Warning "No se pudo confirmar automaticamente la activacion de GitHub Pages via API. Verifica Settings -> Pages en https://github.com/$fullRepo/settings/pages"
 }
 
 $liveUrl = if ($RepoName.Equals("$GitHubUser.github.io", [System.StringComparison]::OrdinalIgnoreCase)) {
