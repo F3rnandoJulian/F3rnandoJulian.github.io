@@ -52,6 +52,7 @@
       btn_copy: "Copiar",
       btn_copy_email: "Copiar correo",
       copied_toast: "Correo copiado al portapapeles",
+      view_repo: "Ver código en GitHub ↗",
 
       kpi_1: "Inversiones públicas modeladas",
       kpi_2: "Puntos geoespaciales WGS84",
@@ -200,6 +201,7 @@
       btn_copy: "Copy",
       btn_copy_email: "Copy email",
       copied_toast: "Email copied to clipboard",
+      view_repo: "View code on GitHub ↗",
 
       kpi_1: "Public investments modeled",
       kpi_2: "WGS84 geospatial points",
@@ -417,7 +419,8 @@
         es: "Herramienta modular para consistencia y seguimiento de cartera de inversiones públicas alineada a Formatos Invierte.pe, SIAF y reportes ejecutivos.",
         en: "Modular toolkit for public investment portfolio consistency checks and tracking aligned with Invierte.pe formats, SIAF, and executive reporting."
       },
-      tags: ["Invierte.pe", "SIAF/MEF", "Python", "Excel"]
+      tags: ["Invierte.pe", "SIAF/MEF", "Python", "Excel"],
+      repoUrl: "https://github.com/F3rnandoJulian/opmi-cartera-suite"
     },
     {
       cats: ["spatial", "ml"],
@@ -456,7 +459,8 @@
         es: "Repositorio estandarizado (kit-econometria-espacial-ml) con flujos reproducibles en R y Python para econometría clásica, estadística espacial, DOE, multivariado y ML.",
         en: "Standardized toolkit (kit-econometria-espacial-ml) with reproducible R and Python workflows for econometrics, spatial statistics, DOE, multivariate analysis, and ML."
       },
-      tags: ["Rscript", "Python", "sf / spdep", "Econometría", "ML"]
+      tags: ["Rscript", "Python", "sf / spdep", "Econometría", "ML"],
+      repoUrl: "https://github.com/F3rnandoJulian/kit-econometria-espacial-ml"
     },
     {
       cats: ["ml", "software"],
@@ -1134,6 +1138,9 @@
           .map((c) => `<span class="cat-tag">${CATEGORY_LABELS[currentLang][c]}</span>`)
           .join("");
         const chips = p.tags.map((t) => `<span class="chip">${t}</span>`).join("");
+        const repoLink = p.repoUrl
+          ? `<a class="project-repo-link" href="${p.repoUrl}" target="_blank" rel="noopener noreferrer">${I18N[currentLang].view_repo}</a>`
+          : "";
         return `
           <article class="project-card">
             <div class="project-card-head">
@@ -1143,6 +1150,7 @@
             <h3>${p.title[currentLang]}</h3>
             <p>${p.desc[currentLang]}</p>
             <div class="chip-row">${chips}</div>
+            ${repoLink}
           </article>
         `;
       })

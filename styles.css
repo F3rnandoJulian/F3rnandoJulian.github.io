@@ -1105,6 +1105,25 @@ html[data-theme="light"] .filter-btn.is-active {
   border-radius: 999px;
 }
 
+.project-repo-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+.project-repo-link:hover,
+.project-repo-link:focus-visible {
+  border-bottom-color: var(--accent-cyan);
+  color: var(--accent-emerald);
+}
+
 /* Research */
 .research-grid {
   display: grid;
