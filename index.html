@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio profesional de Claudio Fernando Julián Rodríguez — Ingeniería Estadística (UNT), Ciencia de Datos, Machine Learning, Estadística Espacial y Automatización Pública.">
+  <meta name="author" content="Claudio Fernando Julián Rodríguez">
+  <meta property="og:title" content="Claudio Fernando Julián Rodríguez | Estadística, ML &amp; Datos Espaciales">
+  <meta property="og:description" content="Modelado predictivo de inversiones públicas, visores geoespaciales, econometría, investigación científica y automatización ETL.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0B1320">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1320'/%3E%3Cpath d='M16 46V18h18v6H23v6h9v6h-9v10h-7zm22 0V18h7v22h11v6H38z' fill='%2338BDF8'/%3E%3Ccircle cx='49' cy='21' r='4' fill='%2334D399'/%3E%3C/svg%3E">
+  <title>Claudio Fernando Julián Rodríguez — Portafolio Cuantitativo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Saltar al contenido principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Inicio — Claudio Fernando Julián Rodríguez">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="currentColor" fill-opacity="0.12"/>
+          <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.5"/>
+          <path d="M8 23V9h9v2.8h-5.8v3.1h4.8v2.8h-4.8V23H8Z" fill="var(--accent-cyan)"/>
+          <path d="M19.2 19.6c0 1.2.4 1.8 1.2 1.8.8 0 1.2-.6 1.2-1.8V9h3.2v10.6c0 3-1.8 4.4-4.4 4.4-2.5 0-4.3-1.4-4.3-4.4h3.1Z" fill="var(--accent-emerald)"/>
+        </svg>
+        <span class="brand-text">
+          <strong>Fernando Julián</strong>
+          <small data-i18n="brand_sub">Estadística · ML · Espacial</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="#laboratorio" data-i18n="nav_lab">Laboratorio</a>
+        <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+        <a href="#investigacion" data-i18n="nav_research">Investigación</a>
+        <a href="#experiencia" data-i18n="nav_experience">Experiencia</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">Ingeniería Estadística · UNT · Tercio Superior (2021–2026)</span>
+          </div>
+
+          <h1 class="hero-title">Claudio Fernando Julián Rodríguez</h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Ciencia de Datos &amp; Machine Learning · Estadística Espacial &amp; Automatización Pública
+          </p>
+
+          <p class="hero-summary" data-i18n="hero_summary">
+            Diseño modelos predictivos, sistemas geoespaciales y pipelines ETL auditables para la toma de decisiones basadas en evidencia en gestión pública, econometría aplicada y finanzas cuantitativas.
+          </p>
+
+          <div class="hero-meta">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="hero_location">Trujillo, Perú</span>
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+              <span data-i18n="hero_org">OPMI / SGPMI — GORE La Libertad</span>
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#laboratorio" data-i18n="cta_lab">Explorar Laboratorio Interactivo</a>
+            <a class="btn btn-secondary" href="#proyectos" data-i18n="cta_projects">Ver Proyectos</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/fernando-julian-642b78306" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.75 0h3.8v1.6h.05c.53-.98 1.83-2.02 3.77-2.02 4.03 0 4.78 2.65 4.78 6.1v5.82h-4v-5.16c0-1.23-.02-2.81-1.71-2.81-1.72 0-1.98 1.34-1.98 2.72v5.25h-4V9.75Z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-ghost" id="github-hero-link" href="https://github.com/TU_USUARIO_GITHUB" target="_blank" rel="noopener noreferrer" data-github-link="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.94 10.94 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen cuantitativo">
+          <div class="hero-card-header">
+            <span class="mono-label" data-i18n="profile_card_title">PERFIL_CUANTITATIVO.MD</span>
+            <span class="badge badge-emerald" data-i18n="profile_card_badge">Verificado</span>
+          </div>
+          <ul class="hero-highlights">
+            <li>
+              <strong class="metric-cyan">AUC 0.9352</strong>
+              <span data-i18n="hl_rf">Alerta temprana de paralización (Random Forest vs XGBoost 0.9322 vs Logit 0.8449)</span>
+            </li>
+            <li>
+              <strong class="metric-emerald">XV CLATSE</strong>
+              <span data-i18n="hl_clatse">Ponente internacional en Medellín (Nov. 2023) · Estadística Espacial sísmica</span>
+            </li>
+            <li>
+              <strong class="metric-cyan">SIGI Web</strong>
+              <span data-i18n="hl_sigi">Flask 14 Blueprints, SQLite WAL, API REST GZIP y Leaflet.js (+3,800 pts WGS84)</span>
+            </li>
+            <li>
+              <strong class="metric-emerald">10+ ETLs</strong>
+              <span data-i18n="hl_etl">Fuentes oficiales MEF/SIAF/SEACE 3.0, Formato 12-B (+800 CUIs) y CEJ (625 exp.)</span>
+            </li>
+          </ul>
+          <div class="hero-card-footer">
+            <span class="mono-label">t1511000121@unitru.edu.pe</span>
+            <button type="button" class="copy-btn" data-copy="t1511000121@unitru.edu.pe" data-i18n="btn_copy">Copiar</button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="container">
+        <div class="kpi-strip" role="list" aria-label="Indicadores clave verificados">
+          <div class="kpi-item" role="listitem">
+            <span class="kpi-value">7,967</span>
+            <span class="kpi-label" data-i18n="kpi_1">Inversiones públicas modeladas</span>
+          </div>
+          <div class="kpi-item" role="listitem">
+            <span class="kpi-value">+3,800</span>
+            <span class="kpi-label" data-i18n="kpi_2">Puntos geoespaciales WGS84</span>
+          </div>
+          <div class="kpi-item" role="listitem">
+            <span class="kpi-value">33,702</span>
+            <span class="kpi-label" data-i18n="kpi_3">Hogares ENAHO (LPA / AIDS)</span>
+          </div>
+          <div class="kpi-item" role="listitem">
+            <span class="kpi-value">888</span>
+            <span class="kpi-label" data-i18n="kpi_4">Procedimientos SEACE (SHA-256)</span>
+          </div>
+          <div class="kpi-item" role="listitem">
+            <span class="kpi-value">625</span>
+            <span class="kpi-label" data-i18n="kpi_5">Expedientes CEJ automatizados</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Live Visual Lab -->
+    <section class="section" id="laboratorio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="lab_kicker">Laboratorio Interactivo</span>
+          <h2 data-i18n="lab_title">Exploradores Cuantitativos en Vivo</h2>
+          <p class="section-desc" data-i18n="lab_desc">
+            Visualizaciones interactivas sin dependencias externas ejecutadas en tu navegador: curvas ROC calibradas a los AUC reportados del proyecto de paralización y un simulador LISA 8×8 con contigüidad Queen e Índice de Moran exacto.
+          </p>
+        </div>
+
+        <div class="lab-shell">
+          <div class="lab-tabs" role="tablist" aria-label="Pestañas del laboratorio interactivo">
+            <button type="button" class="lab-tab is-active" id="tab-roc" role="tab" aria-selected="true" aria-controls="panel-roc" data-tab="roc">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18"/><path d="M3 19c2-7 5-13 18-16"/></svg>
+              <span data-i18n="tab_roc">Curva ROC &amp; Umbral (SHAP)</span>
+            </button>
+            <button type="button" class="lab-tab" id="tab-lisa" role="tab" aria-selected="false" aria-controls="panel-lisa" data-tab="lisa">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span data-i18n="tab_lisa">Simulador Espacial LISA (8×8)</span>
+            </button>
+          </div>
+
+          <!-- Panel A: ROC + SHAP -->
+          <div class="lab-panel is-active" id="panel-roc" role="tabpanel" aria-labelledby="tab-roc">
+            <div class="lab-grid-roc">
+              <div class="canvas-card">
+                <div class="canvas-card-top">
+                  <div>
+                    <h3 data-i18n="roc_chart_title">Comparativa ROC — Alerta Temprana de Paralización</h3>
+                    <p class="small-note" data-i18n="roc_chart_note">Curvas binormales ilustrativas parametrizadas a los AUC verificados (n = 7,967 inversiones).</p>
+                  </div>
+                  <div class="model-toggles" role="group" aria-label="Seleccionar modelo activo">
+                    <button type="button" class="pill-btn is-active" data-model="rf">RF · 0.9352</button>
+                    <button type="button" class="pill-btn" data-model="xgb">XGB · 0.9322</button>
+                    <button type="button" class="pill-btn" data-model="logit">Logit · 0.8449</button>
+                  </div>
+                </div>
+                <div class="canvas-wrap">
+                  <canvas id="roc-canvas" width="620" height="390" aria-label="Gráfico interactivo de curvas ROC comparando Random Forest, XGBoost y Regresión Logística"></canvas>
+                </div>
+                <div class="legend-row">
+                  <span class="legend-item"><i class="swatch swatch-rf"></i> Random Forest (AUC = 0.9352)</span>
+                  <span class="legend-item"><i class="swatch swatch-xgb"></i> XGBoost (AUC = 0.9322)</span>
+                  <span class="legend-item"><i class="swatch swatch-logit"></i> <span data-i18n="lbl_logit">Regresión Logística</span> (AUC = 0.8449)</span>
+                  <span class="legend-item"><i class="swatch swatch-diag"></i> <span data-i18n="lbl_random">Azar</span> (0.5000)</span>
+                </div>
+              </div>
+
+              <div class="controls-card">
+                <div class="control-block">
+                  <div class="control-head">
+                    <label for="threshold-slider" data-i18n="lbl_threshold">Umbral de decisión (τ)</label>
+                    <span class="mono-pill" id="threshold-value">0.50</span>
+                  </div>
+                  <input type="range" id="threshold-slider" min="0.05" max="0.95" step="0.01" value="0.50">
+                  <div class="range-hints">
+                    <span data-i18n="hint_recall">↑ Sensibilidad (más alertas)</span>
+                    <span data-i18n="hint_precision">↑ Especificidad (menos falsas alarmas)</span>
+                  </div>
+                </div>
+
+                <div class="control-block">
+                  <div class="control-head">
+                    <label for="prevalence-slider" data-i18n="lbl_prevalence">Tasa base simulada (π)</label>
+                    <span class="mono-pill" id="prevalence-value">25%</span>
+                  </div>
+                  <input type="range" id="prevalence-slider" min="5" max="50" step="1" value="25">
+                </div>
+
+                <div class="sim-metrics" aria-live="polite">
+                  <div class="sim-metric">
+                    <span data-i18n="m_tpr">Sensibilidad (TPR)</span>
+                    <strong id="metric-tpr">—</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_tnr">Especificidad (TNR)</span>
+                    <strong id="metric-tnr">—</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_prec">Precisión (PPV)*</span>
+                    <strong id="metric-prec">—</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_f1">F1 Score*</span>
+                    <strong id="metric-f1">—</strong>
+                  </div>
+                </div>
+
+                <div class="shap-box">
+                  <div class="shap-head">
+                    <h4 data-i18n="shap_title">Dimensiones de Interpretabilidad (SHAP / OR)</h4>
+                    <span class="badge badge-subtle" data-i18n="shap_badge">Ilustrativo</span>
+                  </div>
+                  <p class="tiny-note" data-i18n="shap_note">
+                    El pipeline real combina Odds Ratios (Logit) con valores SHAP sobre Random Forest y XGBoost. Barras conceptuales de peso relativo por bloque de variables:
+                  </p>
+                  <div class="shap-bars" id="shap-bars"></div>
+                </div>
+
+                <p class="tiny-note disclaimer-line" data-i18n="roc_disclaimer">
+                  *Métricas de umbral derivadas analíticamente de la aproximación binormal con AUC exacto; la prevalencia π es ajustable para explorar el compromiso precisión–cobertura.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel B: Spatial LISA 8x8 -->
+          <div class="lab-panel" id="panel-lisa" role="tabpanel" aria-labelledby="tab-lisa" hidden>
+            <div class="lab-grid-lisa">
+              <div class="canvas-card">
+                <div class="canvas-card-top">
+                  <div>
+                    <h3 data-i18n="lisa_grid_title">Grilla Espacial 8×8 — Contigüidad Queen (W estandarizada)</h3>
+                    <p class="small-note" data-i18n="lisa_grid_note">Haz clic en cualquier celda para alternar su intensidad (0 → 1 → 2 → 3) y recalcular I de Moran y clusters de Anselin al instante.</p>
+                  </div>
+                </div>
+
+                <div class="preset-row" role="group" aria-label="Patrones espaciales predefinidos">
+                  <button type="button" class="pill-btn is-active" data-preset="hotspot" data-i18n="preset_hotspot">Hotspot / Coldspot</button>
+                  <button type="button" class="pill-btn" data-preset="checker" data-i18n="preset_checker">Disperso (I &lt; 0)</button>
+                  <button type="button" class="pill-btn" data-preset="gradient" data-i18n="preset_gradient">Gradiente</button>
+                  <button type="button" class="pill-btn" data-preset="random" data-i18n="preset_random">Aleatorio</button>
+                </div>
+
+                <div class="lisa-grid-wrap">
+                  <div class="lisa-grid" id="lisa-grid" role="grid" aria-label="Grilla espacial interactiva de 8 por 8 celdas"></div>
+                </div>
+
+                <div class="legend-row">
+                  <span class="legend-item"><i class="swatch swatch-hh"></i> HH · <span data-i18n="leg_hh">Alto-Alto (Hotspot)</span></span>
+                  <span class="legend-item"><i class="swatch swatch-ll"></i> LL · <span data-i18n="leg_ll">Bajo-Bajo (Coldspot)</span></span>
+                  <span class="legend-item"><i class="swatch swatch-hl"></i> HL · <span data-i18n="leg_hl">Outlier Alto-Bajo</span></span>
+                  <span class="legend-item"><i class="swatch swatch-lh"></i> LH · <span data-i18n="leg_lh">Outlier Bajo-Alto</span></span>
+                  <span class="legend-item"><i class="swatch swatch-ns"></i> NS · <span data-i18n="leg_ns">No significativo</span></span>
+                </div>
+              </div>
+
+              <div class="controls-card">
+                <div class="sim-metrics lisa-stats" aria-live="polite">
+                  <div class="sim-metric">
+                    <span data-i18n="m_moran_i">I de Moran Global</span>
+                    <strong id="moran-i">—</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_moran_z">z-score (Normal)</span>
+                    <strong id="moran-z">—</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_moran_e">Valor Esperado E[I]</span>
+                    <strong id="moran-e">-0.0159</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span data-i18n="m_moran_regime">Régimen espacial</span>
+                    <strong id="moran-regime" class="regime-text">—</strong>
+                  </div>
+                </div>
+
+                <div class="scatter-block">
+                  <div class="control-head">
+                    <h4 data-i18n="scatter_title">Diagrama de Dispersión de Moran (z vs Wz)</h4>
+                    <span class="mono-pill" id="moran-slope">pendiente = I</span>
+                  </div>
+                  <canvas id="moran-canvas" width="380" height="260" aria-label="Diagrama de dispersión de Moran entre valor estandarizado z y rezago espacial Wz"></canvas>
+                </div>
+
+                <div class="cluster-counts" id="cluster-counts"></div>
+
+                <p class="tiny-note disclaimer-line" id="lisa-cell-info" data-i18n="lisa_hint">
+                  Pasa el cursor o haz clic sobre una celda para inspeccionar su valor zᵢ, rezago Wzᵢ e Iᵢ local (z-score condicional de Anselin, |zᵢ| ≥ 1.65 ≈ α = 0.10 bilateral).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="proj_kicker">Portafolio Aplicado</span>
+          <h2 data-i18n="proj_title">Proyectos Destacados</h2>
+          <p class="section-desc" data-i18n="proj_desc">
+            Selección de sistemas en producción, modelos estadísticos y paquetes reproducibles organizados por dominio.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="f_all">Todos (13)</button>
+          <button type="button" class="filter-btn" data-filter="public" data-i18n="f_public">Gestión Pública &amp; OPMI</button>
+          <button type="button" class="filter-btn" data-filter="spatial" data-i18n="f_spatial">Estadística Espacial &amp; Econometría</button>
+          <button type="button" class="filter-btn" data-filter="ml" data-i18n="f_ml">Machine Learning &amp; Quant</button>
+          <button type="button" class="filter-btn" data-filter="software" data-i18n="f_software">Ingeniería de Software &amp; IA</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section" id="investigacion">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="res_kicker">Producción Académica</span>
+          <h2 data-i18n="res_title">Investigación Científica y Congresos</h2>
+          <p class="section-desc" data-i18n="res_desc">
+            Publicaciones arbitradas y ponencias internacionales centradas en autocorrelación espacial, geoestadística y modelamiento estadístico aplicado.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-meta">
+              <span class="badge badge-cyan">XV CLATSE · Nov. 2023</span>
+              <span class="research-loc" data-i18n="res1_loc">Medellín, Colombia</span>
+            </div>
+            <h3 data-i18n="res1_title">Distribución Espacio-Temporal de Movimientos Sísmicos en Perú (2018–2023)</h3>
+            <p data-i18n="res1_desc">
+              Coautor y ponente. Evaluación de patrones de agrupamiento sísmico mediante Índice de Moran Global y Local (LISA), integrando flujos geoespaciales reproducibles.
+            </p>
+            <div class="chip-row">
+              <span class="chip">GeoDa</span>
+              <span class="chip">QGIS</span>
+              <span class="chip">R</span>
+              <span class="chip">Moran / LISA</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-meta">
+              <span class="badge badge-emerald" data-i18n="res2_venue">Revista de Investigación Estadística UNT · 2024–2025</span>
+              <span class="research-loc" data-i18n="res_coauthor">Coautor</span>
+            </div>
+            <h3 data-i18n="res2_title">Modelos de Interpolación Sísmica mediante Geoestadística</h3>
+            <p data-i18n="res2_desc">
+              Comparación de variografía teórica (modelos Matérn, Exponencial y Gaussiano) y predicción espacial con Kriging Ordinario para superficies sísmicas continuas.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Variografía</span>
+              <span class="chip">Matérn</span>
+              <span class="chip">Kriging Ordinario</span>
+              <span class="chip">R</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-meta">
+              <span class="badge badge-emerald" data-i18n="res3_venue">Revista de Investigación Estadística UNT · 2024–2025</span>
+              <span class="research-loc" data-i18n="res_coauthor">Coautor</span>
+            </div>
+            <h3 data-i18n="res3_title">Indicadores de Desempeño en el Fútbol Peruano (Liga 1)</h3>
+            <p data-i18n="res3_desc">
+              Análisis cuantitativo de métricas de rendimiento colectivo e individual en la Liga 1 peruana, identificando asociaciones lineales fuertes (<code>r = 0.78</code>) con el desempeño en tabla.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Liga 1</span>
+              <span class="chip">r = 0.78</span>
+              <span class="chip">Analítica Deportiva</span>
+              <span class="chip">Estadística Aplicada</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="exp_kicker">Trayectoria</span>
+          <h2 data-i18n="exp_title">Experiencia, Formación y Certificaciones</h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="timeline" aria-label="Experiencia y formación académica">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-date" data-i18n="exp1_date">Sep. 2026 – Actualidad</div>
+              <h3>OPMI / SGPMI — Gobierno Regional La Libertad</h3>
+              <p class="timeline-role" data-i18n="exp1_role">Practicante de Estadística y Ciencia de Datos</p>
+              <ul class="timeline-list">
+                <li data-i18n="exp1_b1">Modelamiento de alerta temprana de paralización sobre 7,967 inversiones públicas (Random Forest AUC = 0.9352, XGBoost AUC = 0.9322, Logit AUC = 0.8449, Odds Ratios y SHAP).</li>
+                <li data-i18n="exp1_b2">Desarrollo y despliegue del Visor Territorial SIGI Web (+3,800 puntos WGS84, Flask 14 Blueprints, SQLite WAL, PythonAnywhere, API REST GZIP y Leaflet.js).</li>
+                <li data-i18n="exp1_b3">Ingeniería de pipelines ETL híbridos (&gt;10 fuentes MEF/SIAF/SEACE 3.0 y Formato 12-B, +800 CUIs), bot judicial CEJ (625 expedientes) y 3 tableros ejecutivos Power BI (Brechas, 12 provincias, Ranking 24 GOREs).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-dot is-emerald" aria-hidden="true"></span>
+              <div class="timeline-date">2021 – 2026</div>
+              <h3 data-i18n="edu_school">Universidad Nacional de Trujillo (UNT)</h3>
+              <p class="timeline-role" data-i18n="edu_role">Ingeniería Estadística · Tercio Superior</p>
+              <ul class="timeline-list">
+                <li data-i18n="edu_b1">Ponente en XV CLATSE (Medellín, 2023) y coautor en la Revista de Investigación Estadística UNT (2024–2025).</li>
+                <li data-i18n="edu_b2">Especialización práctica en estadística espacial, econometría de hogares (ENAHO), aprendizaje automático supervisado y automatización reproducible en R y Python.</li>
+              </ul>
+            </article>
+          </div>
+
+          <aside class="certs-panel" aria-label="Certificaciones verificadas">
+            <h3 data-i18n="certs_title">Certificaciones</h3>
+
+            <div class="cert-group">
+              <div class="cert-issuer">
+                <span class="badge badge-cyan">IBM SkillsBuild</span>
+                <span class="cert-date" data-i18n="cert_ibm_date">Dic. 2025</span>
+              </div>
+              <ul class="cert-list">
+                <li>Data Analysis Using Python</li>
+                <li>Python for Data Science</li>
+                <li>Data Fundamentals</li>
+              </ul>
+            </div>
+
+            <div class="cert-group">
+              <div class="cert-issuer">
+                <span class="badge badge-emerald">UNI · OTI</span>
+                <span class="cert-date">2025</span>
+              </div>
+              <ul class="cert-list">
+                <li>Power BI &amp; DAX</li>
+                <li data-i18n="cert_uni_py">Python Básico</li>
+                <li data-i18n="cert_uni_xl">Excel Avanzado</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="stack_kicker">Capacidades Técnicas</span>
+          <h2 data-i18n="stack_title">Stack Técnico</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3 data-i18n="st_1_title">Estadística &amp; Econometría</h3>
+            <div class="chip-row">
+              <span class="chip">R</span>
+              <span class="chip">Python</span>
+              <span class="chip">GeoDa</span>
+              <span class="chip">QGIS</span>
+              <span class="chip">Moran / LISA</span>
+              <span class="chip">Variografía Matérn</span>
+              <span class="chip">Kriging Ordinario</span>
+              <span class="chip">LPA</span>
+              <span class="chip">Engel / AIDS</span>
+              <span class="chip">RFM</span>
+              <span class="chip">Análisis Discriminante</span>
+              <span class="chip">Monte Carlo</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3 data-i18n="st_2_title">Machine Learning &amp; Datos</h3>
+            <div class="chip-row">
+              <span class="chip">Random Forest</span>
+              <span class="chip">XGBoost</span>
+              <span class="chip">LightGBM</span>
+              <span class="chip">CatBoost</span>
+              <span class="chip">Regresión Logística</span>
+              <span class="chip">Cuantiles / Splines</span>
+              <span class="chip">SHAP</span>
+              <span class="chip">Odds Ratios</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">ddddocr</span>
+              <span class="chip">SQLite / WAL</span>
+              <span class="chip">OHLCV Backtesting</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3 data-i18n="st_3_title">BI &amp; Automatización Pública</h3>
+            <div class="chip-row">
+              <span class="chip">Power BI &amp; DAX</span>
+              <span class="chip">Excel Avanzado</span>
+              <span class="chip">Playwright</span>
+              <span class="chip">Selenium</span>
+              <span class="chip">Requests</span>
+              <span class="chip">GitHub Actions</span>
+              <span class="chip">Task Scheduler</span>
+              <span class="chip">MEF / SIAF</span>
+              <span class="chip">SEACE 3.0</span>
+              <span class="chip">Formato 12-B</span>
+              <span class="chip">CEJ</span>
+              <span class="chip">SHA-256</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3 data-i18n="st_4_title">Ingeniería de Software &amp; IA</h3>
+            <div class="chip-row">
+              <span class="chip">Flask (Blueprints)</span>
+              <span class="chip">API REST GZIP</span>
+              <span class="chip">Leaflet.js</span>
+              <span class="chip">PythonAnywhere</span>
+              <span class="chip">MCP</span>
+              <span class="chip">OpenAPI 3.0.3</span>
+              <span class="chip">Rust (CADCraft)</span>
+              <span class="chip">Gemini API</span>
+              <span class="chip">mpv / Real-Debrid</span>
+              <span class="chip">Pruebas unitarias</span>
+              <span class="chip">JSON / Excel / PDF</span>
+              <span class="chip">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section section-cta" id="contacto">
+      <div class="container cta-box">
+        <div>
+          <span class="section-kicker" data-i18n="contact_kicker">Contacto Profesional</span>
+          <h2 data-i18n="contact_title">¿Conversemos sobre datos, modelos o automatización pública?</h2>
+          <p data-i18n="contact_desc">Disponible para colaboraciones en ciencia de datos, estadística espacial, analítica gubernamental e investigación aplicada.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:t1511000121@unitru.edu.pe">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            t1511000121@unitru.edu.pe
+          </a>
+          <button type="button" class="btn btn-secondary" data-copy="t1511000121@unitru.edu.pe" data-i18n="btn_copy_email">Copiar correo</button>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/fernando-julian-642b78306" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-ghost" id="github-contact-link" href="https://github.com/TU_USUARIO_GITHUB" target="_blank" rel="noopener noreferrer" data-github-link="true">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="current-year">2026</span> <strong>Claudio Fernando Julián Rodríguez</strong> · <span data-i18n="footer_loc">Trujillo, Perú</span>
+      </p>
+      <div class="footer-links">
+        <a href="mailto:t1511000121@unitru.edu.pe">Email</a>
+        <a href="https://www.linkedin.com/in/fernando-julian-642b78306" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/TU_USUARIO_GITHUB" target="_blank" rel="noopener noreferrer" data-github-link="true">GitHub</a>
+        <a href="#top" data-i18n="back_to_top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
